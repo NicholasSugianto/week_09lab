@@ -1,0 +1,27 @@
+### Health check
+GET http://localhost:3000/
+
+### Successful signup
+POST http://localhost:3000/api/signup
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "test@example.com",
+  "password": "1234",
+  "phone": "0912345678"
+}
+
+### Missing field (should 400)
+POST http://localhost:3000/api/signup
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "bad@example.com",
+  "password": "",
+  "phone": ""
+}
+
+### Get signup list
+GET http://localhost:3000/api/signup

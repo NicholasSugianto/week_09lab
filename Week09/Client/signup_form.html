@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Week09 Signup Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 16px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+      }
+
+      label {
+        display: block;
+        margin-top: 12px;
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-top: 4px;
+        box-sizing: border-box;
+      }
+
+      button {
+        margin-top: 16px;
+        padding: 8px 12px;
+        cursor: pointer;
+      }
+
+      #status {
+        margin-top: 12px;
+        font-size: 0.95rem;
+      }
+
+      pre {
+        background: #f5f5f5;
+        padding: 12px;
+        border-radius: 6px;
+        margin-top: 16px;
+        overflow: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Week09 Signup</h1>
+
+    <form id="signup-form">
+      <label>
+        Name
+        <input type="text" name="name" required />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" required />
+      </label>
+
+      <label>
+        Password
+        <input type="password" name="password" required />
+      </label>
+
+      <label>
+        Phone
+        <input type="text" name="phone" required />
+      </label>
+
+      <button type="submit" id="submit-btn">Submit</button>
+      <button type="button" id="view-list-btn">View Registration List</button>
+    </form>
+
+    <div id="status"></div>
+
+    <h2>API Response</h2>
+    <pre id="result">(no data yet)</pre>
+
+    <script src="signup_form.js"></script>
+  </body>
+</html>
